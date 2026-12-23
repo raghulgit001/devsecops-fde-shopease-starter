@@ -2,8 +2,7 @@ import re
 import sqlite3
 import os
 
-LLM_API_KEY = "abidsewsa554==51s"
-
+LLM_API_KEY = "sk-proj-1234567890abcdef1234567890abcdef1234567890abcdef"
 # solution 2 in YAML File:
 #env:
  # LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
